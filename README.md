@@ -30,7 +30,6 @@
 - [Tecnologias](#tecnologias)
 - [Arquitetura e modelo de dados](#arquitetura-e-modelo-de-dados)
 - [Metodologia](#metodologia)
-- [Como instalar](#como-instalar)
 - [Equipe](#equipe)
 - [Aprendizados](#aprendizados)
 
@@ -176,16 +175,6 @@ Usamos o **Scrum**, uma abordagem ágil, iterativa e incremental. O trabalho foi
 - permite melhorar o produto continuamente com base no feedback
 
 O processo passou por levantamento das necessidades do público-alvo, prototipação no Figma, desenvolvimento, testes com usuários e ajustes.
-
-## Como instalar
-
-O APK de demonstração está disponível na aba [**Releases**](../../releases) deste repositório.
-
-1. Baixe o arquivo `chronos.apk` no celular (Android 7.0 ou superior)
-2. Permita a instalação de apps de fontes desconhecidas quando o Android pedir
-3. Abra o Chronos, crie uma conta e faça login
-
-> O app depende do projeto Firebase original. Se ele estiver desativado, o login e as salas não vão funcionar.
 
 ## Equipe
 
